@@ -9,8 +9,9 @@ in the file
 I built this to be safe, so that someone else can not get in the system and even if they do, all 
 the info is in the report file
 
-## How to rin it
-1. Run: chmod + x system_audit.sh
+## How to run it
+1. Clone this repository
+2. Run: chmod + x system_audit.sh
 2. Run: ./system_audit.sh
 3. Check the audit_report_[date-time].txt file for results
 
