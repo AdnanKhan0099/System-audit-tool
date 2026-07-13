@@ -1,6 +1,6 @@
 #!/bin/bash
 REPORT="audit_report_$(date +%Y-%m-%d_%H-%M-%S).txt"
-exec > "$REPORT"2>&1
+exec > "$REPORT" 2>&1
 echo "----- System Info -----"
 whoami
 uname -a
